@@ -1,0 +1,9 @@
+# kisi bhi page pr tailwindcss chahiye 
+
+# How to include tailwind and flowbite in your html file
+
+#1.  command from inputcss se  compile hokar outputcss bane   {npx tailwindcss -i src/main/resources/static/CSS/input.css -o src/main/resources/static/css/output.css --watch}
+
+#2. jis page mein apko tailwindcss chahiye  include outputcss in  your html
+
+#3. if you want flowbite: include css and javascript using CDN link
